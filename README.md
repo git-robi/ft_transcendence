@@ -5,7 +5,20 @@ A full-stack single-page web application centered around a real-time 1v1 Pong ga
 
 Users can sign up, play Pong against each other or an AI opponent, chat with friends, climb the leaderboard, and manage their profiles. The platform also exposes a public API with an interactive playground, supports six languages, and runs in a fully containerized Docker environment secured with a WAF, rate limiting, and HashiCorp Vault.
 
-![Homepage](docs/homepage.png)
+<table>
+  <tr>
+    <td align="center" width="50%"><b>Login with GitHub</b><br><img src="docs/screenshots/1-github-login.png" alt="GitHub OAuth authorization screen"></td>
+    <td align="center" width="50%"><b>Adding friends</b><br><img src="docs/screenshots/2-friends.png" alt="Two browsers side by side: a friend request is accepted and the friend shows as online"></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><b>Live chat</b><br><img src="docs/screenshots/3-live-chat.png" alt="Two browsers side by side exchanging chat messages in real time"></td>
+    <td align="center" width="50%"><b>Public API</b><br><img src="docs/screenshots/4-public-api.png" alt="Calling the public API from a terminal, first without a key, then with a Bearer API key"></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><b>User profile</b><br><img src="docs/screenshots/5-profile.png" alt="Profile page with level, stats, achievements and match history"></td>
+    <td align="center" width="50%"><b>Pong</b><br><img src="docs/screenshots/6-pong.png" alt="A Pong match against the AI"></td>
+  </tr>
+</table>
 
 ---
 
